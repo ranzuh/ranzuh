@@ -1,9 +1,8 @@
 ## Hi there 👋
 
-- 🔬 Read my explorations at [eetura.dev](https://eetura.dev)
-- 🔭 Looking for exciting opportunities in AI/ML/DL.
-- 🌱 I’m currently learning NLP with transformers. Check out [KalevalaGPT](https://github.com/ranzuh/KalevalaGPT)
-- 🤗 Check out my profile at Hugging Face: [ranzuh](https://huggingface.co/ranzuh)
+- 🔬 Read about my explorations at [eetura.dev](https://eetura.dev)
+- ♟️ I author a pretty strong chess engine [Ratsu](https://github.com/ranzuh/ratsu) ([2892 Elo @ CCRL Blitz](https://computerchess.org.uk/404/)). You can play against it in lichess: [ratsu-bot](https://lichess.org/@/ratsu-bot)
+- 🌱 I'm interested in how LLMs work. See [KalevalaGPT](https://github.com/ranzuh/KalevalaGPT) for reference implementation that rambles text from the Finnish epic, Kalevala.
 - 🤖 In my Master's thesis, I explored the application of Multi-Agent RL for mobile manipulation. [Code](https://github.com/TIERS/isaac-marl-mobile-manipulation) [Thesis](https://www.utupub.fi/handle/10024/175972)
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/eetu-rantala)
 <!--
