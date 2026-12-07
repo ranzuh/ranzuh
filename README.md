@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 🔬 Read my explorations at [eetura.dev](eetura.dev)
+- 🔬 Read my explorations at [eetura.dev](https://eetura.dev)
 - 🔭 Looking for exciting opportunities in AI/ML/DL.
 - 🌱 I’m currently learning NLP with transformers. Check out [KalevalaGPT](https://github.com/ranzuh/KalevalaGPT)
 - 🤗 Check out my profile at Hugging Face: [ranzuh](https://huggingface.co/ranzuh)
